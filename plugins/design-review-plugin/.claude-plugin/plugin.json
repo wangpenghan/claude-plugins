@@ -1,0 +1,8 @@
+{
+  "name": "design-review-plugin",
+  "description": "对原型和组件进行设计规范一致性审查，识别违规元素并建议将新增设计模式纳入主题",
+  "version": "1.0.0",
+  "author": {
+    "name": "TrackingPage Team"
+  }
+}

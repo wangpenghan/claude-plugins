@@ -1,0 +1,8 @@
+{
+  "name": "project-guide-plugin",
+  "description": "Axhub Make 项目全流程引导 — 判断项目状态，指导用户高效使用",
+  "version": "1.0.0",
+  "author": {
+    "name": "TrackingPage Team"
+  }
+}

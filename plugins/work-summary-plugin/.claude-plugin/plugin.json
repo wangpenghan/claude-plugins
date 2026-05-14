@@ -1,0 +1,8 @@
+{
+  "name": "work-summary-plugin",
+  "description": "生成项目工作总结；默认生成当日日报，也支持自定义时间范围",
+  "version": "1.0.0",
+  "author": {
+    "name": "TrackingPage Team"
+  }
+}

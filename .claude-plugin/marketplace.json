@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/marketplace",
   "name": "tracking-plugins",
-  "description": "盯控页面团队 Claude Code 插件市场 - 包含车站综控相关盯控与作业监控类工具",
+  "description": "盯控页面团队 Claude Code 插件市场 - 原型设计与开发的效率工具集",
   "owner": {
     "name": "TrackingPage Team",
     "email": ""
@@ -10,5 +10,30 @@
   "metadata": {
     "pluginRoot": "./plugins"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "design-review-plugin",
+      "source": "design-review-plugin",
+      "description": "对原型和组件进行设计规范一致性审查，识别违规元素并建议将新增设计模式纳入主题",
+      "version": "1.0.0"
+    },
+    {
+      "name": "frontend-design-plugin",
+      "source": "frontend-design-plugin",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality",
+      "version": "1.0.0"
+    },
+    {
+      "name": "project-guide-plugin",
+      "source": "project-guide-plugin",
+      "description": "Axhub Make 项目全流程引导 — 判断项目状态，指导用户高效使用",
+      "version": "1.0.0"
+    },
+    {
+      "name": "work-summary-plugin",
+      "source": "work-summary-plugin",
+      "description": "生成项目工作总结；默认生成当日日报，也支持自定义时间范围",
+      "version": "1.0.0"
+    }
+  ]
 }
