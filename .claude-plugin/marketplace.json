@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/marketplace",
+  "name": "tracking-plugins",
+  "description": "盯控页面团队 Claude Code 插件市场 - 包含车站综控相关盯控与作业监控类工具",
+  "owner": {
+    "name": "TrackingPage Team",
+    "email": ""
+  },
+  "version": "1.0.0",
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": []
+}
